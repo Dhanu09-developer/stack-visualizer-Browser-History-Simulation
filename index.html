@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stack Visualizer For Browser History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Browser History Simulation</h1>
+
+<input type="text" id="url" placeholder="Enter URL">
+<button onclick="visitPage()">Visit</button>
+<button onclick="goBack()">Back</button>
+<button onclick="goForward()">Forward</button>
+
+<h3>Current Page: <span id="current">None</span></h3>
+
+<div class="container">
+    <div>
+        <h3>Back Stack</h3>
+        <ul id="backStack"></ul>
+    </div>
+
+    <div>
+        <h3>Forward Stack</h3>
+        <ul id="forwardStack"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
